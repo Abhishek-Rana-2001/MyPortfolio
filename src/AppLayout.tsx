@@ -1,6 +1,7 @@
 import { Outlet, useLocation } from 'react-router';
-import Header from './components/layout/Header';
-import  Background from './components/layout/Background';
+import Header from '@/components/layout/Header';
+import  Background from '@/components/layout/Background';
+import Footer from '@/components/layout/Footer';
 
 function AppLayout() {
   const location = useLocation();
@@ -12,7 +13,7 @@ function AppLayout() {
       <main className='flex-1'>
         <Outlet />
       </main>
-      {location.pathname !== '/login' && location.pathname !== '/signup' && <footer>Footer</footer>}
+      {location.pathname !== '/login' && location.pathname !== '/signup' && <Footer />}
     </div>
   );
 }

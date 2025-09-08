@@ -8,6 +8,7 @@ html,
 body {
   width: 100vw;
   overflow-x: clip;
+  scrollbar-gutter: stable;
 }
 
 @custom-variant dark (&:is(.dark *));

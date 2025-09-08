@@ -26,7 +26,7 @@ const containerVariants = {
 
 const Hero = () => {
   return (
-    <Wrapper id="hero" className="dm:h-[80vh] h-[70vh] content-center relative" >
+    <Wrapper id="hero" className="md:h-[90vh] h-[70vh] content-center relative" >
       <motion.div
         variants={containerVariants}
         initial="initial"
@@ -67,8 +67,10 @@ const Hero = () => {
         </motion.div>
 
         <motion.div variants={fadeInFromTopVariants} className='flex items-center gap-3 justify-center mt-10'>
-          <Button variant={"outline"}>📄 View Portfolio</Button>
-          <ContactForm />
+          <Button variant={"secondary"} className='bg-white dark:bg-card cursor-pointer'>📄 View Portfolio</Button>
+          <Button className='cursor-pointer' onClick={()=>{
+            document.getElementById("contact")?.scrollIntoView({behavior:"smooth"})
+          }}> 🚀 Get Started</Button>
         </motion.div>
       </motion.div>
 
